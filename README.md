@@ -15,16 +15,18 @@ Pilih salah satu akun contoh di halaman masuk. Kata sandinya `contoh123`.
 ## Menu
 
 - **Dashboard**: isinya berbeda untuk super admin, direksi, HR, kepala cabang, dan karyawan
-- **Persetujuan**: cuti, pindah unit kerja, SoW, KPI jabatan, dokumen, dan perbaikan alat
+- **Persetujuan**: cuti, tukar shift, pindah unit kerja, SoW, KPI jabatan, dokumen, dan perbaikan alat
 - **SDM**: ringkasan karyawan, data karyawan, dan pindah unit kerja
 - **SoW**: tugas tiap jabatan, yang mengisi checklist cabang
-- **Operasional Cabang**: checklist harian, kerusakan alat, dan komplain
+- **Operasional Cabang**: checklist harian beserta catatannya, dan kerusakan alat
 - **KPI dan Kinerja**: KPI ditentukan manajemen dari SoW, karyawan mengisi realisasi, atasan memeriksa
-- **Penilaian 360**: atasan, rekan, bawahan, dan diri sendiri
+- **Penilaian 360**: tampil hanya saat super admin membuka periodenya, disarankan tiap 6 bulan. Asal nilai hanya terlihat oleh direksi dan HR
 - **Dokumen**: daftar dokumen dan pengubah SOP menjadi tugas
 - **Impor Excel**: 16 format yang bisa diunduh, diisi, lalu diimpor
 - **Pengguna dan Role**: khusus super admin
-- **Pengaturan**: cabang, alur persetujuan, dan riwayat perubahan
+- **Pengaturan**: tambah, ubah, dan hapus cabang, periode penilaian 360, serta riwayat perubahan
+
+Rapor, laporan KPI, KPI jabatan, SoW, laporan harian cabang, data karyawan, surat pindah, lembar persetujuan, dan rekap 360 bisa diunduh sebagai PDF.
 
 ## Penyimpanan data
 
@@ -43,7 +45,8 @@ Lalu buka `http://localhost:8000`.
 | File | Isi |
 | --- | --- |
 | `index.html` | Seluruh tampilan, aturan, dan data contoh |
-| `assets/logo-sbi-light.svg` | Logo SBI |
+| `assets/logo-sbi-light.svg`, `assets/logo-sbi.svg` | Logo SBI untuk layar dan PDF |
 | `assets/exceljs.min.js` | ExcelJS 4.4.0 (MIT), pembuat dan pembaca file Excel |
+| `assets/jspdf.umd.min.js`, `assets/jspdf.plugin.autotable.min.js` | jsPDF 4.2.1 dan jsPDF-AutoTable 5.0.9 (MIT), pembuat PDF |
 
-File lain di `assets/` berasal dari website KPI versi sebelumnya dan tidak dipakai lagi. Versi itu masih ada di riwayat commit `600c74f`.
+`assets/instrument-sans.woff2` berasal dari website KPI sebelumnya dan tidak dipakai lagi. Versi itu masih ada di riwayat commit `600c74f`.
