@@ -45,6 +45,7 @@ Lalu buka `http://localhost:8000`.
 | File | Isi |
 | --- | --- |
 | `index.html` | Seluruh tampilan, aturan, dan data contoh |
+| `versi.txt` | Nomor versi terbaru. Samakan dengan `VERSI` di `index.html` setiap kali memperbarui |
 | `assets/logo-sbi-light.svg`, `assets/logo-sbi.svg` | Logo SBI untuk layar dan PDF |
 | `assets/exceljs.min.js` | ExcelJS 4.4.0 (MIT), pembuat dan pembaca file Excel |
 | `assets/jspdf.umd.min.js`, `assets/jspdf.plugin.autotable.min.js` | jsPDF 4.2.1 dan jsPDF-AutoTable 5.0.9 (MIT), pembuat PDF |
