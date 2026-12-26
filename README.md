@@ -16,12 +16,12 @@ Pilih salah satu akun contoh di halaman masuk. Kata sandinya `contoh123`.
 
 - **Dashboard**: isinya berbeda untuk super admin, direksi, HR, kepala cabang, dan karyawan
 - **Persetujuan**: cuti, tukar shift, pindah unit kerja, SoW, KPI jabatan, dokumen, dan perbaikan alat
-- **SDM**: ringkasan karyawan, data karyawan, dan pindah unit kerja
-- **SoW**: tugas tiap jabatan, yang mengisi checklist cabang
+- **SDM**: ringkasan, data karyawan (tambah, ubah, catat keluar), kehadiran, dan pindah unit kerja
+- **SoW**: tugas, hasil yang diharapkan, dan batas wewenang tiap jabatan. Tugas harian mengisi checklist cabang
 - **Operasional Cabang**: checklist harian beserta catatannya, dan kerusakan alat
 - **KPI dan Kinerja**: KPI ditentukan manajemen dari SoW, karyawan mengisi realisasi, atasan memeriksa
 - **Penilaian 360**: tampil hanya saat super admin membuka periodenya, disarankan tiap 6 bulan. Asal nilai hanya terlihat oleh direksi dan HR
-- **Dokumen**: daftar dokumen dan pengubah SOP menjadi tugas
+- **Dokumen**: unggah dan unduh file, serta pengubah SOP menjadi tugas
 - **Impor Excel**: 16 format yang bisa diunduh, diisi, lalu diimpor
 - **Pengguna dan Role**: khusus super admin
 - **Pengaturan**: tambah, ubah, dan hapus cabang, periode penilaian 360, serta riwayat perubahan
