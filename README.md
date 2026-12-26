@@ -1,45 +1,49 @@
-# Sistem KPI SBI Group
+# Web manajerial SBI Group
 
-Website untuk memantau KPI brand, cabang, divisi, karyawan, dan mitra SBI Group (Samasta Boga Indonesia).
+Contoh (prototipe) web untuk mengelola SDM, operasional cabang, dan KPI SBI Group (Samasta Boga Indonesia).
 
-> Semua angka, nama karyawan, dan nama mitra di dalam kode ini adalah **data contoh karangan**, bukan data SBI Group.
+Buka: https://bintangningwang.github.io/kpisbi/
 
-## Fitur
+> Semua nama karyawan dan angka di dalam kode ini adalah **data contoh karangan**, bukan data SBI Group.
 
-- Ringkasan kinerja: angka kunci, tren 12 bulan, skor brand, dan prioritas perbaikan
-- Target dan realisasi per bulan, termasuk per cabang
-- KPI pribadi: karyawan mengusulkan, atasan menyetujui dan memeriksa
-- Penilaian karyawan dan masukan 360 derajat
-- Rapor mitra konstruksi, supply, dan jasa lain
-- Rencana perbaikan, laporan, dan tutup buku bulanan
-- Dokumen PDF A4 dengan kolom tanda tangan
-- Mode Siang dan Malam
+## Masuk
 
-## Menjalankan
+Pilih salah satu akun contoh di halaman masuk. Kata sandinya `contoh123`.
 
-Tidak perlu instalasi atau proses build. Jalankan server lokal dari folder ini:
+**Login ini belum mengamankan data.** Pemeriksaannya berjalan di browser. Jangan masukkan kata sandi atau data karyawan asli.
+
+## Menu
+
+- **Dashboard**: isinya berbeda untuk super admin, direksi, HR, kepala cabang, dan karyawan
+- **Persetujuan**: cuti, pindah unit kerja, SoW, KPI jabatan, dokumen, dan perbaikan alat
+- **SDM**: ringkasan karyawan, data karyawan, dan pindah unit kerja
+- **SoW**: tugas tiap jabatan, yang mengisi checklist cabang
+- **Operasional Cabang**: checklist harian, kerusakan alat, dan komplain
+- **KPI dan Kinerja**: KPI ditentukan manajemen dari SoW, karyawan mengisi realisasi, atasan memeriksa
+- **Penilaian 360**: atasan, rekan, bawahan, dan diri sendiri
+- **Dokumen**: daftar dokumen dan pengubah SOP menjadi tugas
+- **Impor Excel**: 16 format yang bisa diunduh, diisi, lalu diimpor
+- **Pengguna dan Role**: khusus super admin
+- **Pengaturan**: cabang, alur persetujuan, dan riwayat perubahan
+
+## Penyimpanan data
+
+Belum ada. Semua perubahan hilang saat halaman dimuat ulang. Versi asli memerlukan database, login, dan pemeriksaan hak akses di server, misalnya PHP dan MySQL di hosting.
+
+## Menjalankan di komputer
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Lalu buka `http://localhost:8000`. Jangan buka `index.html` langsung dengan klik ganda, karena logo di PDF bisa tidak muncul.
-
-## Penyimpanan data
-
-| Tempat dibuka | Data contoh | Data asli |
-| --- | --- | --- |
-| Claude (artifact) | Bisa | Bisa, disimpan di database artifact |
-| Server lokal atau hosting lain | Bisa, hilang saat halaman dimuat ulang | Belum tersambung |
-
-Untuk dipakai di hosting sendiri, website ini masih memerlukan database, login pengguna, dan pembatasan akses per peran di sisi server. Pilihan "Tampilan untuk" hanya menyederhanakan menu dan bukan pengaman data.
+Lalu buka `http://localhost:8000`.
 
 ## Isi folder
 
 | File | Isi |
 | --- | --- |
-| `index.html` | Seluruh tampilan, rumus, dan data contoh |
-| `assets/logo-sbi.svg`, `assets/logo-sbi-light.svg` | Logo SBI |
-| `assets/instrument-sans.woff2` | Font Instrument Sans (SIL Open Font License) |
-| `assets/jspdf.umd.min.js` | jsPDF 4.2.1 (MIT), pembuat PDF |
-| `assets/jspdf.plugin.autotable.min.js` | jsPDF-AutoTable 5.0.9 (MIT), tabel PDF |
+| `index.html` | Seluruh tampilan, aturan, dan data contoh |
+| `assets/logo-sbi-light.svg` | Logo SBI |
+| `assets/exceljs.min.js` | ExcelJS 4.4.0 (MIT), pembuat dan pembaca file Excel |
+
+File lain di `assets/` berasal dari website KPI versi sebelumnya dan tidak dipakai lagi. Versi itu masih ada di riwayat commit `600c74f`.
